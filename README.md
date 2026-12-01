@@ -1,7 +1,7 @@
 # Computer Vision and Explainable Deep Learning (Grad-CAM) for Steel Surface Defect Inspection
 
 <details open>
-<summary><b>🇬🇧 Executive Summary (English)</b></summary>
+<summary><b>Executive Summary (English)</b></summary>
 <br>
 This project develops an end-to-end Computer Vision, Explainable Deep Learning (XAI), and Edge Computing inspection system for hot-rolled steel strips using the real NEU Surface Defect Database (1,800 grayscale optical captures of 200&times;200 pixels across 6 balanced defect families and 1,800 Pascal VOC <code>.xml</code> ground-truth annotations):
 <ul>
@@ -13,7 +13,7 @@ This project develops an end-to-end Computer Vision, Explainable Deep Learning (
 </details>
 
 <details>
-<summary><b>🇪🇸 Resumen Ejecutivo (Castellano)</b></summary>
+<summary><b>Resumen Ejecutivo (Castellano)</b></summary>
 <br>
 Este proyecto desarrolla un sistema integral de Visión Artificial, Deep Learning Explicable (XAI) y Edge Computing para la inspección superficial de chapa de acero laminado en caliente utilizando el dataset real NEU Surface Defect Database (1.800 capturas ópticas en escala de grises de 200&times;200 píxeles en 6 familias equilibradas de defectos y 1.800 anotaciones <code>.xml</code> en formato Pascal VOC):
 <ul>
@@ -290,13 +290,7 @@ Below the KPIs, the visual results are organized into two columns. On the left, 
 
 In short, this interactive dashboard brings together every component built throughout the project, such as optical physics, 2D CNN classification, Grad-CAM explainability, and real-time CPU inference, into a practical tool that plant engineers can use directly on the shop floor.
 
-To run the application locally from the `Proyecto3` directory (opening in your browser at `http://localhost:8501`):
-
-```bash
-streamlit run app/steel_inspection_app.py
-```
-
-The following animated walkthrough shows the application in action:
+To run the application locally from the `Proyecto3` directory (opening in your browser at `http://localhost:8501`) or in the following [link](https://realtimeedgecomputingbenchmark-ayknfvisgvmembtg9guzrz.streamlit.app/). The following animated walkthrough shows the application in action:
 
 ![Interactive Web Application for Steel Surface Defect Inspection](img/steel_inspection_app.gif)
 
